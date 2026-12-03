@@ -10,9 +10,10 @@ I am open to web and API penetration testing and application security opportunit
 
 ### [Terraria PwnBox — Web Security CTF](https://github.com/aminasadi-sec/terraria-pwnbox-writeup)
 
-Selected technical write-ups from an intentionally vulnerable web-security challenge environment, covering HTTP analysis, access control, injection, SSRF, and API behavior. The repository also includes a Python helper developed for a local archive puzzle.
+A web-security portfolio comprising 17 case studies from existing notes, an attributed reference for the remaining 14 challenge levels, and a local Python archive utility. The case studies emphasize HTTP analysis, access control, parser behavior, security impact, and defensive engineering.
 
-- [Technical write-up](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/terraria-pwnbox.md)
+- [Technical case studies](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/terraria-pwnbox.md)
+- [Complete challenge reference and source comparison](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/challenge-reference.md)
 - [Python archive helper](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/extract_nested_archives.py)
 
 ## Technical focus
