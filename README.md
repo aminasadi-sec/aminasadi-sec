@@ -16,6 +16,10 @@ I compared two browser observations of identical uploaded content, traced the di
 
 Two fields on the same page produced different browser behavior. The report follows saved setup instructions into the author’s session and explains what the review workflow leaves unverified.
 
+### [When a Profile Photo Has Two Representations](https://github.com/aminasadi-sec/aminasadi-sec/blob/main/case-studies/profile-photo-delivery.md)
+
+An anonymized case study of original and processed image delivery, the scope of browser execution, and the program’s duplicate disposition.
+
 ### [Terraria PwnBox — Web Security CTF](https://github.com/aminasadi-sec/terraria-pwnbox-writeup)
 
 I completed all 31 levels of this educational web security CTF. The portfolio contains 17 case studies from existing notes, 14 expanded analyses reconstructed with credited public sources, and a local Python archive utility. Original captures are not available for every level. The case studies emphasize HTTP analysis, access control, parser behavior, security impact, and defensive engineering.
