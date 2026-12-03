@@ -1,10 +1,10 @@
 # Mohammad Amin Asadi
 
-**Web & API Security Researcher | Penetration Testing | Bug Bounty**
+**Web & API Security Researcher** · Open to penetration testing and application security roles
 
-I am an independent security researcher focused on manual, evidence-driven testing of web applications and APIs. Since 2024, I have been developing practical experience through authorized bug bounty programs, vulnerability disclosure programs (VDPs), and security labs.
+[معرفی فارسی](https://github.com/aminasadi-sec/aminasadi-sec/blob/main/README.fa.md) · [Email](mailto:mohammadamin.asadi.sec@gmail.com) · [HackerOne](https://hackerone.com/mohammadamin-asadi-sec)
 
-I am open to web and API penetration testing and application security opportunities.
+I test web applications and APIs manually, with a focus on access control, session handling and how services interpret HTTP requests. Since 2024, I have practiced through security labs, authorized bug bounty programs and vulnerability disclosure programs.
 
 ## Featured work
 
@@ -14,7 +14,7 @@ I completed all 31 levels of this educational web security CTF. The portfolio co
 
 - [Technical case studies](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/terraria-pwnbox.md)
 - [Complete challenge reference and source comparison](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/challenge-reference.md)
-- [Python archive helper](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/extract_nested_archives.py)
+- [Python archive helper](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/extract_nested_archives.py) and [regression tests](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/test_extract_nested_archives.py)
 
 ## Technical focus
 
@@ -38,8 +38,3 @@ I completed all 31 levels of this educational web security CTF. The portfolio co
 - Explain the security impact, limitations, and potential remediation.
 
 I distinguish lab exercises and research observations from confirmed production vulnerabilities. Private or undisclosed findings are not published here.
-
-## Connect
-
-- [HackerOne](https://hackerone.com/mohammadamin-asadi-sec)
-- [Email](mailto:mohammadamin.asadi.sec@gmail.com)
