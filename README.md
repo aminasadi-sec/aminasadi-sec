@@ -1,18 +1,44 @@
-# Profile-README
 # Mohammad Amin Asadi
 
-Web Application Security Researcher — Bug Bounty & CTF
+**Web & API Security Researcher | Penetration Testing | Bug Bounty**
 
-I do manual security testing of web applications and APIs (Burp Suite,
-browser dev tools), focused on access control, injection, SSRF, and
-authentication/JWT issues. I also work through CTF challenges and
-document what I learn.
+I am an independent security researcher focused on manual, evidence-driven testing of web applications and APIs. Since 2024, I have been developing practical experience through authorized bug bounty programs, vulnerability disclosure programs (VDPs), and security labs.
 
-**Currently**
-- Testing on public bug bounty programs
-- Solving web-exploitation CTF challenges
-- Writing up findings and methodology
+I am open to web and API penetration testing and application security opportunities.
 
-**Contact**
-- Email: mohammadamin.asadi.sec@gmail.com
-- LinkedIn
+## Featured work
+
+### [Terraria PwnBox — Web Security CTF](https://github.com/aminasadi-sec/terraria-pwnbox-writeup)
+
+Selected technical write-ups from an intentionally vulnerable web-security challenge environment, covering HTTP analysis, access control, injection, SSRF, and API behavior. The repository also includes a Python helper developed for a local archive puzzle.
+
+- [Technical write-up](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/terraria-pwnbox.md)
+- [Python archive helper](https://github.com/aminasadi-sec/terraria-pwnbox-writeup/blob/main/extract_nested_archives.py)
+
+## Technical focus
+
+| Area | Topics |
+| --- | --- |
+| Access control | Authentication, session management, authorization, IDOR/BOLA |
+| Web security | XSS, insecure file uploads, business logic |
+| API security | HTTP request/response analysis, API endpoints, GraphQL |
+| Additional practice | SQLi, NoSQLi, SSRF, XXE, SSTI and other OWASP vulnerability classes |
+
+## Tools & environment
+
+- **Testing:** Burp Suite Professional, browser DevTools, Postman, curl
+- **Supporting tools:** ffuf, nuclei, sqlmap
+- **Scripting & environment:** Python, Bash, Ubuntu Linux, Git
+
+## Research approach
+
+- Understand application behavior and define a testable hypothesis.
+- Validate observations within the authorized scope and document reproducible evidence.
+- Explain the security impact, limitations, and potential remediation.
+
+I distinguish lab exercises and research observations from confirmed production vulnerabilities. Private or undisclosed findings are not published here.
+
+## Connect
+
+- [HackerOne](https://hackerone.com/mohammadamin-asadi-sec)
+- [Email](mailto:mohammadamin.asadi.sec@gmail.com)
