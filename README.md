@@ -8,6 +8,10 @@ I test web applications and APIs manually, with a focus on access control, sessi
 
 ## Featured work
 
+### [SVG upload — stored script execution on an asset host](https://github.com/aminasadi-sec/aminasadi-sec/blob/main/case-studies/svg-upload.md)
+
+I compared two browser observations of identical uploaded content, traced the difference to the published media type, and documented the limits of the observed impact and the checks a fix should pass.
+
 ### [Terraria PwnBox — Web Security CTF](https://github.com/aminasadi-sec/terraria-pwnbox-writeup)
 
 I completed all 31 levels of this educational web security CTF. The portfolio contains 17 case studies from existing notes, 14 expanded analyses reconstructed with credited public sources, and a local Python archive utility. Original captures are not available for every level. The case studies emphasize HTTP analysis, access control, parser behavior, security impact, and defensive engineering.
