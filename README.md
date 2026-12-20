@@ -20,6 +20,10 @@ Two fields on the same page produced different browser behavior. The report foll
 
 An anonymized case study of original and processed image delivery, the scope of browser execution, and the program’s duplicate disposition.
 
+### [Reflected XSS — Real-World Security Research](https://github.com/aminasadi-sec/aminasadi-sec/blob/main/security-research/reflected-xss-case-study.md)
+
+An anonymized report documenting reflected input, browser execution, HTTP evidence and vendor disclosure correspondence. Vendor validation remains unverified.
+
 ### [Terraria PwnBox — Web Security CTF](https://github.com/aminasadi-sec/terraria-pwnbox-writeup)
 
 I completed all 31 levels of this educational web security CTF. The portfolio contains 17 case studies from existing notes, 14 expanded analyses reconstructed with credited public sources, and a local Python archive utility. Original captures are not available for every level. The case studies emphasize HTTP analysis, access control, parser behavior, security impact, and defensive engineering.
