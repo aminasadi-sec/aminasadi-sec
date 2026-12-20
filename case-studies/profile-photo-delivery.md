@@ -16,7 +16,7 @@ These observations came from different inputs and delivery paths. They do not fo
 
 ## What the signature established
 
-The application selected a media type and included it in the upload signature. The SVG result was consistent with storage accepting the type the application had authorized. There was no evidence in these observations of a forged signature or a change to the signed type.
+The application selected a media type and included it in the upload signature. The SVG result was consistent with storage accepting the type the application had authorized. The session notes indicate that the application's accepted file-type enumeration included SVG. The original and transformed delivery paths therefore need distinct security policies, even when the upload signature is enforced correctly. There was no evidence in these observations of a forged signature or a change to the signed type.
 
 For the engineering team, that distinction changes the fix. Tighter enforcement of an already signed media type would still leave a policy question: which representations of a profile photo should visitors be able to retrieve? If the product intends to publish raster images, the processed output and the retained original need separate publication decisions.
 
