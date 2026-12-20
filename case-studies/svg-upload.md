@@ -1,14 +1,14 @@
-# Same bytes, same .png URL, different browser behavior
+# Identical SVG content, different delivery types and browser behavior
 
 **Mohammad Amin Asadi** · Anonymized web security finding
 
-The most informative line in my notes came from the browser: the script displayed the origin of the host serving the uploaded file. The address still ended in `.png`. I compared that visit with an earlier one in which I had opened the same URL and seen no script execution. Both responses succeeded. Both contained the same SVG bytes. What changed was the media type on the response.
+The most informative line in my notes came from the browser: the script displayed the origin of the host serving the uploaded file. The address still ended in `.png`. I compared that visit with an earlier one in which I had opened a separate asset URL with the same filename extension and seen no script execution. Both responses succeeded. Both contained the same SVG bytes. What changed was the media type on the response.
 
 ## Two deliveries of the same file
 
 The following are edited excerpts from my session notes. The host and path are placeholders. The notes preserve the status and media type for each response, but only an abbreviated body. I have omitted the body from both excerpts. They are not full packet captures.
 
-**Request recorded for both visits**
+**Representative request shape (different object identifiers in each run)**
 
 ```http
 GET /[redacted]/[asset-id].png
@@ -33,7 +33,13 @@ Content-Type: image/svg+xml
 
 On direct navigation, the embedded script ran and displayed the asset host’s origin. The HTTP excerpt documents what the service returned. The origin display was a separate observation in the browser. Together they show that the stored file could be delivered as an executable document on that host.
 
+## Evidence limitations
+
+The session notes contain distinct object identifiers for the two runs. They also flag a discrepancy between the recorded upload header and the narrative for the executing run. The delivery responses and browser observations support the reported outcome, but the original upload header requires independent capture verification.
+
 ## Where the upload policy lost effect
+
+The architecture comprised an application GraphQL authorization request, a presigned object-storage upload, and CDN delivery. The recorded signature metadata did not bind the media-type header; this is a policy boundary, not evidence of signature forgery.
 
 The application made an image-type decision when it authorized the upload. A storage component subsequently accepted the object and its media-type metadata, and a delivery component used that metadata when serving the published file. The recorded responses were consistent with the storage metadata determining the delivered type. The PNG filename survived the entire process, even when the delivery response described an SVG document.
 
