@@ -1,4 +1,4 @@
-# Two fields, two outcomes: Stored XSS in an integration listing
+# Two fields, two outcomes: Stored script execution in an integration listing
 
 *An anonymized case study in how a saved value was rendered in a developer’s browser.*
 
@@ -27,6 +27,10 @@ That negative result helped define the fix. The evidence implicated the instruct
 We observed execution in the submitting account. The outstanding question was whether another reader received the same rendering. A reviewer could see the same component, a separately escaped view, or plain text. The submission notice alone could not distinguish those possibilities.
 
 The record establishes stored script execution in the author's session. It contains no observation of execution in a reviewer’s browser, another tenant’s session, or a public visitor’s browser. No account takeover or severity rating is claimed.
+
+## Related research and limits
+
+The class also investigated cross-origin trust between the asset and authentication services. A related chain was reproduced in a separately controlled laboratory environment. This is not evidence of production account takeover or of execution in a reviewer session.
 
 ## Remediation and acceptance criteria
 
